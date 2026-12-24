@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtest_rsa.a CMakeFiles/test_rsa.dir/src/test_rsa.o
+/usr/bin/ranlib libtest_rsa.a
