@@ -1,0 +1,2 @@
+add_library(bits_functions SHARED src/bits_functions.cpp)
+target_include_directories(bits_functions PUBLIC include)
